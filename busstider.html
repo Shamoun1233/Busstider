@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busstider</title>
+</head>
+<body>
+    
+    <div class="busstider">
+        <h1>Busstider</h1>
+    </div>
+
+    <p class="undertitle">Schema för hela veckan</p>
+
+    <ul>
+        <li><strong>Måndag</strong>: 8:31-8:41</li>
+        <li><strong>Tisdag</strong>: 8:31-8:41</li>
+        <li><strong>Onsdag</strong>: 8:31-8:41</li>
+        <li><strong>Torsdag</strong>: 8:16-8:26</li>
+        <li><strong>Fredag</strong>: 8:31-8:41</li>
+    </ul>
+
+    <a href="specialschema.html">
+    <p class="Special">Special Schema</p>
+        </a>
+    <p>Powered By SL</p>
+
+    <style>
+        .busstider {
+           width: 60%;
+           max-width: 400px;
+           min-width: 220px;
+           height: 150px;
+           background-color: rgb(255, 0, 25);
+           border-radius: 32px;
+           margin: 24px auto 16px auto;
+           box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            text-align: center;
+            padding-top: 50px;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 2rem;
+        }
+
+        body {
+            background-color: rgb(76, 12, 12);
+            margin: 0;
+            padding: 0;
+        }
+
+        .undertitle{
+            text-align: center;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 1.25rem;
+            margin: 16px 10px 24px 10px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 1.1rem;
+            text-align: center;
+            margin: 0 10px 24px 10px;
+        }
+        p {
+            text-align: center;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+            margin: 10px;
+        }
+
+        .Special {
+            text-align: center;
+            color: yellow;
+            font-family: Arial, sans-serif;
+            font-size: 1.25rem;
+            margin: 18px 0;
+        }
+        a {
+            text-decoration: none;
+        }
+        a:hover .Special {
+            color: orange;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .busstider {
+                width: 95%;
+                min-width: unset;
+                height: 100px;
+                border-radius: 18px;
+            }
+            h1 {
+                padding-top: 24px;
+                font-size: 1.3rem;
+            }
+            .undertitle {
+                font-size: 1rem;
+                margin-bottom: 16px;
+            }
+            ul {
+                font-size: 1rem;
+            }
+            p, .Special {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</body>
+</html>
